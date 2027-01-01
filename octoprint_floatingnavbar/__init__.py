@@ -16,6 +16,10 @@ class floatingnavbar(octoprint.plugin.AssetPlugin,octoprint.plugin.SettingsPlugi
 
 	def get_version(self):
 		return self._plugin_version
+
+	##~~ TemplatePlugin mixin
+	def is_template_autoescaped(self):
+		return True
 		
 	##~~ Softwareupdate hook
 	def get_update_information(self):
@@ -30,13 +34,13 @@ class floatingnavbar(octoprint.plugin.AssetPlugin,octoprint.plugin.SettingsPlugi
 				repo="OctoPrint-FloatingNavbar",
 				current=self._plugin_version,
 				stable_branch=dict(
-					name="Stable", branch="master", comittish=["master"]
+					name="Stable", branch="master", commitish=["master"]
 				),
 				prerelease_branches=[
 					dict(
 						name="Release Candidate",
 						branch="rc",
-						comittish=["rc", "master"],
+						commitish=["rc", "master"],
 					)
 				],
 

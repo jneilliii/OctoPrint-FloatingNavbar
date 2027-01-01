@@ -1,2 +1,5 @@
 include README.md
 include requirements.txt
+recursive-include octoprint_floatingnavbar/templates *
+recursive-include octoprint_floatingnavbar/translations *
+recursive-include octoprint_floatingnavbar/static *

@@ -1,0 +1,42 @@
+[build-system]
+requires = [
+    "setuptools>=68",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OctoPrint-FloatingNavbar"
+version = "0.3.8"
+description = "Simple plugin that makes the navbar float and always display on top."
+authors = [
+    { name = "jneilliii", email = "jneilliii+octoprint@gmail.com" },
+]
+requires-python = ">=3.7,<4"
+dependencies = []
+dynamic = [
+    "license",
+]
+
+[project.entry-points."octoprint.plugin"]
+floatingnavbar = "octoprint_floatingnavbar"
+
+[project.urls]
+Homepage = "https://github.com/jneilliii/OctoPrint-FloatingNavbar"
+
+[project.optional-dependencies]
+develop = [
+    "go-task-bin",
+]
+
+[project.readme]
+file = "README.md"
+content-type = "text/markdown"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+    "octoprint_floatingnavbar",
+    "octoprint_floatingnavbar.*",
+]
